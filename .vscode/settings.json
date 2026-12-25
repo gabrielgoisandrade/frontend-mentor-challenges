@@ -1,0 +1,7 @@
+{
+    "stylelint.validate": ["css"],
+    "css.validate": false,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.stylelint": "never"
+    }
+}
