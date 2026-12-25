@@ -1,11 +1,39 @@
 {
-    "extends": ["stylelint-config-standard", "stylelint-config-recess-order"],
-    "plugins": ["stylelint-plugin-defensive-css", "stylelint-selector-bem-pattern"],
+    "extends": [
+        "stylelint-config-standard",
+        "stylelint-config-recess-order"
+    ],
+    "plugins": [
+        "stylelint-plugin-defensive-css",
+        "stylelint-selector-bem-pattern"
+    ],
     "rules": {
         "selector-class-pattern": null,
-        "plugin/selector-bem-pattern": [{"preset": "bem"}, {"severity": "warning"}],
-        "defensive-css/require-flex-wrap": [true, {"severity": "warning"}],
-        "defensive-css/require-background-repeat": [true, {"severity": "warning"}],
-        "declaration-no-important": [true, {"severity": "warning"}]
+        "plugin/selector-bem-pattern": [
+            {
+                "preset": "bem"
+            },
+            {
+                "severity": "warning"
+            }
+        ],
+        "defensive-css/require-flex-wrap": [
+            true,
+            {
+                "severity": "warning"
+            }
+        ],
+        "defensive-css/require-background-repeat": [
+            true,
+            {
+                "severity": "warning"
+            }
+        ],
+        "declaration-no-important": [
+            true,
+            {
+                "severity": "warning"
+            }
+        ]
     }
 }
